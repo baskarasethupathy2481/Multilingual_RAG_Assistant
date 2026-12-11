@@ -127,7 +127,7 @@ pip install -r requirements.txt
 Create a `.env` file:
 
 ```text
-OPENAI_API_KEY=your_api_key_here
+GROQ_API_KEY=your_api_key_here
 ```
 
 Never commit the `.env` file to GitHub.
