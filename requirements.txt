@@ -1,0 +1,17 @@
+fastapi
+uvicorn
+python-multipart
+streamlit
+requests
+langchain
+langchain-ollama
+langchain-community
+langchain-text-splitters
+langchain-chroma
+langgraph
+chromadb
+pypdf
+python-dotenv
+langchain-ollama>=1.2.0
+
+langchain-groq
