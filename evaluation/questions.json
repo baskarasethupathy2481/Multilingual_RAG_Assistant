@@ -1,0 +1,18 @@
+[
+  {
+    "question": "what is the company name?",
+    "expected_keywords": [
+      "Python",
+      "machine learning",
+      "generative AI"
+    ]
+  },
+  {
+    "question": "where is the hea office?",
+    "expected_keywords": [
+      "AWS",
+      "Azure",
+      "cloud"
+    ]
+  }
+]
